@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Editor backup / swap files
+*.save
+*.swp
+*~
